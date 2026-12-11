@@ -1,0 +1,8 @@
+analysis,cluster,n,clusters,converged,aic,design_rank,parameters
+direct_full,example_id,30060,5010,True,28921.911128351094,10,10
+direct_full_premise,premise_cluster,30060,1670,True,28921.911128351094,10,10
+direct_screened,premise_cluster,29538,1649,True,28272.106708648018,10,10
+alternative_character_length,premise_cluster,30060,1670,True,28919.91444308492,10,10
+direct_and_translated,premise_cluster,40080,1670,True,41519.78773756427,10,10
+inconsistency_full,premise_cluster,20040,1670,True,19928.095716152613,9,9
+inconsistency_screened,premise_cluster,19692,1649,True,19418.213373533108,9,9

@@ -1,0 +1,3 @@
+language,nli_examples,unique_sentences,generation_limit_sentences,empty_translation_sentences,repeated_punctuation_sentences,repeated_character_sentences,repeated_word_sentences,structurally_flagged_examples,semantic_screening_examples,labse_truncated_examples,expanded_flagged_examples,expanded_flagged_percentage,sensitivity_examples
+hi,5010,6675,5,0,4,2,0,24,3,9,24,0.47904191616766467,4923
+ta,5010,6674,10,0,1,2,2,36,43,24,67,1.3373253493013972,4923

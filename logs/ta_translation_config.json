@@ -1,0 +1,12 @@
+{
+    "model_id": "ai4bharat/indictrans2-indic-en-dist-200M",
+    "revision": "d66a2122ad6d28184f3dc3797b652bd80ae3f65f",
+    "language": "ta",
+    "precision": "torch.float16",
+    "batch_size": 32,
+    "num_beams": 5,
+    "max_source_length": 256,
+    "max_new_tokens": 256,
+    "length_sorted_batching": true,
+    "source_hash": "5b3eaca0566abf0ac880ca775ddcaa54de2cb4ff81968b22bf5e7b59b5a3856f"
+}

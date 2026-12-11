@@ -1,0 +1,3 @@
+model,tokenizer_class,fast_tokenizer,base_vocabulary_size,total_vocabulary_size,model_max_length,padding_side,truncation_side,pair_special_tokens,loading_time_seconds
+mDeBERTa-v3,DebertaV2Tokenizer,True,250101,250102,512,right,right,3,6.537739774999977
+XLM-V,XLMRobertaTokenizer,True,901629,901629,512,right,right,4,11.43616570200004

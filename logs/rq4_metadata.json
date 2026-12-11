@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "seed": 42,
+  "bootstrap_reps": 10000,
+  "bins": 15,
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "predictions": 50100,
+  "screened": 49230,
+  "brier_definition": "sum of squared probability errors over three classes",
+  "bootstrap_unit": "English premise cluster",
+  "intervals": "pointwise percentile 95%; exploratory, no multiplicity adjustment",
+  "limitations": [
+    "ECE depends on binning and finite sample size",
+    "No recalibration fitted on test data",
+    "Benchmark semantic equivalence is not fully verified",
+    "Calibration differences do not establish causality"
+  ]
+}

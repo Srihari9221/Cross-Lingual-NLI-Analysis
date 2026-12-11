@@ -1,0 +1,5 @@
+model_key,model,language,total_examples,truncated_examples,truncation_rate_pct,truncated_quality_flagged,truncated_structural_flagged,truncated_sensitivity_included,total_tokens_removed,truncated_accuracy_pct,non_truncated_accuracy_pct
+mdeberta,mDeBERTa-v3,hi,5010,3,0.059880239520958084,3,3,0,62,33.33333333333333,81.94527661274216
+mdeberta,mDeBERTa-v3,ta,5010,17,0.3393213572854291,17,17,0,224,41.17647058823529,77.46845583817344
+xlmv,XLM-V,hi,5010,0,0.0,0,0,0,0,,79.86027944111777
+xlmv,XLM-V,ta,5010,0,0.0,0,0,0,0,,75.78842315369262

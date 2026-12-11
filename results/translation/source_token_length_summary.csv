@@ -1,0 +1,3 @@
+language,unique_sentences,mean_source_tokens,median_source_tokens,p95_source_tokens,maximum_source_tokens,above_initial_limit
+Hindi,6675,19.27191011235955,17.0,40.0,199,0
+Tamil,6674,19.47602637099191,17.0,40.0,203,0

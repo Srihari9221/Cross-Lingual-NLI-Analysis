@@ -1,0 +1,3 @@
+model_key,model,language,language_name,condition,examples,mean_premise_tokens,mean_hypothesis_tokens,mean_content_tokens,mean_input_tokens,median_input_tokens,std_input_tokens,p95_input_tokens,max_input_tokens,mean_tokens_per_word,total_unknown_tokens,examples_with_unknown_tokens,examples_requiring_truncation
+mdeberta,mDeBERTa-v3,hi,Hindi,translated,5010,27.195808383233533,13.507385229540919,40.70319361277445,43.70319361277445,42.0,18.46952916202788,67.0,538,1.5203029916668929,0,0,3
+mdeberta,mDeBERTa-v3,ta,Tamil,translated,5010,27.636526946107786,13.334930139720559,40.97145708582834,43.97145708582834,41.0,35.07886593618714,67.0,535,1.5337289716307865,0,0,17

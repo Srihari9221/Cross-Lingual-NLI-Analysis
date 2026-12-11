@@ -1,0 +1,3 @@
+source_language,language_name,input_language,condition,examples,sensitivity_examples,entailment_examples,neutral_examples,contradiction_examples,expanded_quality_flags,mean_original_words,mean_translated_words,mean_original_chars,mean_translated_chars
+hi,Hindi,en,translated,5010,4923,1670,1670,1670,24,31.686027944111775,27.001596806387226,157.03253493013972,154.36147704590817
+ta,Tamil,en,translated,5010,4923,1670,1670,1670,67,19.8061876247505,26.622754491017965,179.00439121756486,149.64431137724551

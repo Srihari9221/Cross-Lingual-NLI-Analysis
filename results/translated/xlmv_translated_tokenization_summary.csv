@@ -1,0 +1,3 @@
+model_key,model,language,language_name,condition,examples,mean_premise_tokens,mean_hypothesis_tokens,mean_content_tokens,mean_input_tokens,median_input_tokens,std_input_tokens,p95_input_tokens,max_input_tokens,mean_tokens_per_word,total_unknown_tokens,examples_with_unknown_tokens,examples_requiring_truncation
+xlmv,XLM-V,hi,Hindi,translated,5010,22.062275449101797,11.026147704590818,33.08842315369262,37.08842315369262,36.0,13.664986219586753,56.0,282,1.2391586012156064,0,0,0
+xlmv,XLM-V,ta,Tamil,translated,5010,21.777245508982038,10.919960079840319,32.69720558882236,36.69720558882236,35.0,19.723086268080877,55.0,286,1.2521633095388909,0,0,0

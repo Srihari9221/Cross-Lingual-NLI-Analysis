@@ -1,0 +1,38 @@
+{
+    "datasets": {
+        "en": "facebook/xnli",
+        "hi": "Divyanshu/indicxnli",
+        "ta": "Divyanshu/indicxnli"
+    },
+    "split": "test",
+    "datasets_library_version": "4.8.5",
+    "languages": [
+        "en",
+        "hi",
+        "ta"
+    ],
+    "samples_per_language": 5010,
+    "total_samples": 15030,
+    "label_mapping": {
+        "0": "Entailment",
+        "1": "Neutral",
+        "2": "Contradiction"
+    },
+    "random_seed": 42,
+    "flagged_source_indices": [
+        412,
+        413,
+        1089,
+        1090,
+        1420,
+        1421,
+        1805,
+        2901,
+        2902
+    ],
+    "flagged_positions": 9,
+    "positional_label_agreement": 100.0,
+    "semantic_alignment_verified": false,
+    "records_removed": 0,
+    "labels_modified": 0
+}

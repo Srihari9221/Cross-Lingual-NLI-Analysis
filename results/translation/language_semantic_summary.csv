@@ -1,0 +1,3 @@
+language,sentence_occurrences,mean_original_alignment,mean_translation_fidelity,mean_reference_recovery,mean_similarity_change,reference_similarity_improved_pct
+hi,10020,0.85134244,0.8681822,0.94031847,0.08897597,94.8502994011976
+ta,10020,0.8383264,0.8759503,0.89901876,0.0606923,87.7445109780439

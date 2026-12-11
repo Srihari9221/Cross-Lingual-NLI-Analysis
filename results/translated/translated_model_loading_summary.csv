@@ -1,0 +1,3 @@
+model_key,model,model_id,revision,parameter_count,parameter_memory_gib,loading_seconds,precision,tokenizer_class,tokenizer_is_fast,tokenizer_vocab_size,tokenizer_total_size,pair_special_tokens,padding_side,truncation_side
+mdeberta,mDeBERTa-v3,MoritzLaurer/mDeBERTa-v3-base-mnli-xnli,,278811651,1.038654338568449,18.12657280899998,torch.float32,DebertaV2Tokenizer,True,250101,250102,3,right,right
+xlmv,XLM-V,MoritzLaurer/xlm-v-base-mnli-xnli,,778495491,2.9001217000186443,49.40070526399995,torch.float32,XLMRobertaTokenizer,True,901629,901629,4,right,right

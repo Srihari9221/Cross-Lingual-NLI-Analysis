@@ -1,0 +1,146 @@
+{
+    "notebook": "05_Translation.ipynb",
+    "created_at_utc": "2026-12-05T22:08:19.982560+00:00",
+    "random_seed": 42,
+    "environment": {
+        "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "gpu_name": "Tesla T4",
+        "gpu_memory_gib": 14.56317138671875,
+        "cuda_version": "13.0",
+        "package_versions": {
+            "torch": "2.14.1+cu130",
+            "transformers": "4.51.3",
+            "huggingface-hub": "0.30.2",
+            "tokenizers": "0.21.1",
+            "sentence-transformers": "4.1.0",
+            "indictranstoolkit": "1.1.1",
+            "sentencepiece": "0.2.3",
+            "sacremoses": "0.2.0",
+            "protobuf": "6.33.6",
+            "numpy": "2.4.6",
+            "pandas": "2.2.3",
+            "scikit-learn": "1.6.1",
+            "scipy": "1.16.3",
+            "matplotlib": "3.10.0",
+            "seaborn": "0.13.2",
+            "tqdm": "4.67.3",
+            "Pillow": "11.3.0"
+        }
+    },
+    "translation_configuration": {
+        "model_id": "ai4bharat/indictrans2-indic-en-dist-200M",
+        "precision": "torch.float16",
+        "batch_size": 32,
+        "num_beams": 5,
+        "max_source_length": 256,
+        "max_new_tokens": 256,
+        "do_sample": false,
+        "target_language": "eng_Latn",
+        "length_sorted_batching": true,
+        "deduplicated_translation": true,
+        "checkpoint_interval_batches": 20,
+        "hindi_configuration": {
+            "model_id": "ai4bharat/indictrans2-indic-en-dist-200M",
+            "revision": "d66a2122ad6d28184f3dc3797b652bd80ae3f65f",
+            "language": "hi",
+            "precision": "torch.float16",
+            "batch_size": 32,
+            "num_beams": 5,
+            "max_source_length": 256,
+            "max_new_tokens": 256,
+            "length_sorted_batching": true,
+            "source_hash": "9ab364876cd09666021a169732081e2fd61c81cc7d25a00773a5b9fef08fe9d7"
+        },
+        "tamil_configuration": {
+            "model_id": "ai4bharat/indictrans2-indic-en-dist-200M",
+            "revision": "d66a2122ad6d28184f3dc3797b652bd80ae3f65f",
+            "language": "ta",
+            "precision": "torch.float16",
+            "batch_size": 32,
+            "num_beams": 5,
+            "max_source_length": 256,
+            "max_new_tokens": 256,
+            "length_sorted_batching": true,
+            "source_hash": "5b3eaca0566abf0ac880ca775ddcaa54de2cb4ff81968b22bf5e7b59b5a3856f"
+        }
+    },
+    "precision_diagnostic": {
+        "precisions_compared": [
+            "FP16",
+            "FP32"
+        ],
+        "diagnostic_language": "Tamil",
+        "unique_sentences_tested": 12,
+        "identical_translation_outputs": 12,
+        "selected_precision": "FP16",
+        "limitation": "Targeted diagnostic only; identical sample outputs do not establish full-dataset precision equivalence."
+    },
+    "dataset": {
+        "source_languages": [
+            "hi",
+            "ta"
+        ],
+        "translated_nli_examples": 10020,
+        "sensitivity_examples": 9846,
+        "sentence_occurrences": 20040,
+        "unique_sentences_translated": 13349,
+        "redundant_translations_avoided": 6691,
+        "additional_records_excluded": 0,
+        "original_labels_modified": 0,
+        "manual_translation_corrections": 0
+    },
+    "runtime": {
+        "total_measured_translation_seconds": 297.04490925599816,
+        "total_session_wall_seconds": 302.4659224410002,
+        "estimated_uncached_translation_seconds": 556.4153546299974,
+        "timing_method": "GPU-synchronized batch measurements amortized across unique sentences.",
+        "model_loading_excluded": true,
+        "warmup_excluded": true,
+        "uncached_runtime_is_estimated": true,
+        "independent_timed_runs_per_language": 1
+    },
+    "semantic_analysis": {
+        "model_id": "sentence-transformers/LaBSE",
+        "embedding_dimension": 768,
+        "batch_size": 64,
+        "maximum_sequence_length": 256,
+        "maximum_observed_tokens": 260,
+        "unique_sentences_encoded": 31942,
+        "unique_sentences_requiring_truncation": 11,
+        "embedding_runtime_seconds": 47.79997943700005,
+        "sentence_level_records": 20040,
+        "pair_level_records": 10020,
+        "low_similarity_threshold": 0.4,
+        "semantic_equivalence_established": false,
+        "additional_records_excluded": 0
+    },
+    "quality_screening": {
+        "low_similarity_threshold": 0.4,
+        "repeated_character_minimum_run": 10,
+        "repeated_punctuation_minimum_run": 10,
+        "repeated_word_minimum_words": 10,
+        "repeated_word_frequency_threshold": 0.4,
+        "expanded_flagged_examples": 91,
+        "expanded_flags_used_for_exclusion": false,
+        "original_sensitivity_subset_preserved": true,
+        "semantic_equivalence_established": false
+    },
+    "limitations": [
+        "LaBSE similarity is an approximate semantic screening measure, not proof of logical equivalence.",
+        "English-to-English reference recovery and cross-lingual alignment may not be directly comparable because of embedding language effects.",
+        "Some LaBSE inputs required truncation; their similarity scores require cautious interpretation.",
+        "Translation outputs may inherit existing IndicXNLI dataset errors.",
+        "Translation may introduce semantic errors even when automated quality flags are absent.",
+        "Structural quality checks are exploratory diagnostics, not validated error detectors.",
+        "The precision diagnostic used a small targeted sample and was not a comprehensive benchmark.",
+        "Generation outputs may depend on batch composition and numerical implementation.",
+        "Uncached translation runtime is estimated from amortized measured sentence costs.",
+        "Runtime measurements reflect one timed execution per language on the available Colab GPU."
+    ],
+    "validation": {
+        "checks_passed": 66,
+        "checks_failed": 0
+    }
+}

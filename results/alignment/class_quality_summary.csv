@@ -1,0 +1,4 @@
+nli_class,original_examples,affected_positions,affected_percentage,retained_examples
+Contradiction,1670,27,1.6167664670658684,1643
+Entailment,1670,32,1.9161676646706587,1638
+Neutral,1670,28,1.6766467065868262,1642

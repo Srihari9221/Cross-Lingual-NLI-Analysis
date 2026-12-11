@@ -1,0 +1,4 @@
+model,language,example_id,premise,hypothesis,unknown_tokens,quality_flag,sensitivity_include
+mDeBERTa-v3,en,xnli_test_03240,"The FBI legal attach�'s office in Paris first contacted the French government on August 16 or 17, shortly after speaking to the Minneapolis case agent on the telephone.",The FBI has an office in Paris.,1,False,True
+mDeBERTa-v3,en,xnli_test_03241,"The FBI legal attach�'s office in Paris first contacted the French government on August 16 or 17, shortly after speaking to the Minneapolis case agent on the telephone.",The FBI isn't allowed to operate in France.,1,False,True
+mDeBERTa-v3,en,xnli_test_03242,"The FBI legal attach�'s office in Paris first contacted the French government on August 16 or 17, shortly after speaking to the Minneapolis case agent on the telephone.",The FBI opened an office in Paris in 1925.,1,False,True

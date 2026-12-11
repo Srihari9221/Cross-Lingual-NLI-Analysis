@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "model": "sentence-transformers/LaBSE",
+  "primary_positions": 5010,
+  "concern_positions": 87,
+  "sensitivity_positions": 4923,
+  "semantic_equivalence_established": false,
+  "records_removed_from_primary": 0,
+  "labels_modified": 0
+}

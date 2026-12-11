@@ -1,0 +1,7 @@
+model,language,example_id,total_words,premise_tokens,hypothesis_tokens,content_tokens,total_input_tokens,tokens_per_word,exceeds_max_length
+mDeBERTa-v3,English,xnli_test_00000,26,32,9,41,44,1.5769230769230769,False
+mDeBERTa-v3,Hindi,xnli_test_00000,33,52,13,65,68,1.9696969696969697,False
+mDeBERTa-v3,Tamil,xnli_test_00000,17,32,11,43,46,2.5294117647058822,False
+XLM-V,English,xnli_test_00000,26,27,7,34,38,1.3076923076923077,False
+XLM-V,Hindi,xnli_test_00000,33,32,7,39,43,1.1818181818181819,False
+XLM-V,Tamil,xnli_test_00000,17,23,7,30,34,1.7647058823529411,False

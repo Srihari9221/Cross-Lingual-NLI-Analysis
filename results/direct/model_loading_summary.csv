@@ -1,0 +1,3 @@
+model_key,model,total_parameters,parameter_size_gb,loading_time_seconds,precision
+mdeberta,mDeBERTa-v3,278811651,1.038654338568449,16.17198185799998,torch.float32
+xlmv,XLM-V,778495491,2.9001217000186443,118.79802329100016,torch.float32

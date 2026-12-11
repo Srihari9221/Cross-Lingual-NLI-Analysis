@@ -1,0 +1,27 @@
+{
+  "notebook": "07_RQ1_Cross_Lingual_Performance.ipynb",
+  "status": "completed",
+  "created_utc": "2026-12-05T22:46:32.349236+00:00",
+  "seed": 42,
+  "bootstrap_repetitions": 10000,
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "seaborn": "0.13.2"
+  },
+  "upstream_manifest_sha256": "869290fe0f568a52c7008faae1382a91fa5f91495fd6f253b932e234321d4590",
+  "full_predictions": 30060,
+  "sensitivity_predictions": 29538,
+  "multiplicity": "Holm, six comparisons per subset per test method",
+  "limitations": [
+    "Positional alignment is not exhaustive semantic verification.",
+    "Example-level McNemar assumes independent pairs; premise-cluster analysis addresses shared-premise dependence as a sensitivity check.",
+    "Cluster sign-flip assumes exchangeability of cluster differences.",
+    "Bootstrap intervals are pointwise.",
+    "Benchmark training overlap is unverified."
+  ]
+}

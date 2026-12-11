@@ -1,0 +1,11 @@
+source_index,affected_language,issue_type,description,example_id
+412,ta,information_omission,Hypothesis loses information about two recesses.,xnli_test_00412
+413,ta,conflicting_duplicate,Identical translated text to index 412 with a different label.,xnli_test_00413
+1089,ta,conflicting_duplicate,Identical translated text to index 1090 with a different label.,xnli_test_01089
+1090,ta,negation_loss,Not impossible becomes impossible.,xnli_test_01090
+1420,hi,information_omission,Claim about graduating in the same year is omitted.,xnli_test_01420
+1421,hi,conflicting_duplicate,Identical translated text to index 1420 with a different label.,xnli_test_01421
+1420,ta,incomplete_translation,Translated hypothesis appears incomplete.,xnli_test_01420
+2901,all,source_annotation_conflict,Identical text to index 2902 with a different label.,xnli_test_02901
+2902,all,source_annotation_conflict,Identical text to index 2901 with a different label.,xnli_test_02902
+1805,ta,repetitive_translation_degeneration,"Tamil premise repeatedly contains the phrase 'சில சமயங்களில்', losing the original meaning.",xnli_test_01805

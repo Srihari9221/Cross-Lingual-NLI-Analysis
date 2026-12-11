@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "seed": 42,
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "statsmodels": "0.15.0",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0",
+    "seaborn": "0.13.2"
+  },
+  "full_predictions": 50100,
+  "direct_predictions": 30060,
+  "paired_inconsistency_rows": 20040,
+  "formula": "error ~ log_words_z + tokens_per_word_z + lexical_overlap_z + negation_mismatch + C(model_key) + C(language) + C(label)",
+  "standardization": {
+    "log_words": [
+      3.2283465808158245,
+      0.40932601864991774
+    ],
+    "tokens_per_word": [
+      1.7653072035200121,
+      0.6455584744352137
+    ],
+    "lexical_overlap": [
+      0.14517576612055705,
+      0.12462874222538241
+    ],
+    "log_chars": [
+      5.032880622534642,
+      0.41080596066411207
+    ]
+  },
+  "limitations": [
+    "Whitespace words and exact surface negation markers are imperfect across languages.",
+    "Regression associations are not causal.",
+    "Shared English premise clustering is a proxy for dependence.",
+    "No new examples excluded.",
+    "Exploratory feature tests use Holm adjustment within each fit."
+  ]
+}

@@ -1,0 +1,7 @@
+language,sentence_type,mean,maximum,truncated
+en,premise,25.38562874251497,59,0
+en,hypothesis,13.420958083832335,44,0
+hi,premise,29.833532934131735,200,0
+hi,hypothesis,15.84810379241517,55,0
+ta,premise,28.475449101796407,203,0
+ta,hypothesis,15.341317365269461,57,0

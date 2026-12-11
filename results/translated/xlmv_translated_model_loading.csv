@@ -1,0 +1,2 @@
+model_key,model,model_id,revision,parameter_count,parameter_memory_gib,loading_seconds,precision,tokenizer_class,tokenizer_is_fast,tokenizer_vocab_size,tokenizer_total_size,pair_special_tokens,padding_side,truncation_side
+xlmv,XLM-V,MoritzLaurer/xlm-v-base-mnli-xnli,,778495491,2.9001217000186443,49.40070526399995,torch.float32,XLMRobertaTokenizer,True,901629,901629,4,right,right

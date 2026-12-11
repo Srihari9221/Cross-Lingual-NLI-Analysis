@@ -1,0 +1,3 @@
+precision,sentences,empty_translations,generation_limit_reached,repeated_punctuation,mean_generated_tokens,total_translation_seconds,peak_gpu_memory_gib
+FP16,12,0,3,3,91.0,7.199806050999996,2.911844253540039
+FP32,12,0,3,3,91.0,9.581862538999985,5.689470291137695

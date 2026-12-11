@@ -1,0 +1,101 @@
+source_index,affected_language,issue_type,description,example_id,discovery_method
+412,ta,information_omission,Hypothesis loses information about two recesses.,xnli_test_00412,dataset_quality
+413,ta,conflicting_duplicate,Identical translated text to index 412 with a different label.,xnli_test_00413,dataset_quality
+1089,ta,conflicting_duplicate,Identical translated text to index 1090 with a different label.,xnli_test_01089,dataset_quality
+1090,ta,negation_loss,Not impossible becomes impossible.,xnli_test_01090,dataset_quality
+1420,hi,information_omission,Claim about graduating in the same year is omitted.,xnli_test_01420,dataset_quality
+1421,hi,conflicting_duplicate,Identical translated text to index 1420 with a different label.,xnli_test_01421,dataset_quality
+1420,ta,incomplete_translation,Translated hypothesis appears incomplete.,xnli_test_01420,dataset_quality
+2901,all,source_annotation_conflict,Identical text to index 2902 with a different label.,xnli_test_02901,dataset_quality
+2902,all,source_annotation_conflict,Identical text to index 2901 with a different label.,xnli_test_02902,dataset_quality
+1805,ta,repetitive_translation_degeneration,"Tamil premise repeatedly contains the phrase 'சில சமயங்களில்', losing the original meaning.",xnli_test_01805,dataset_quality
+1803,ta,repetitive_translation_degeneration,Repeated Tamil premise loses source meaning,xnli_test_01803,dataset_quality
+1804,ta,repetitive_translation_degeneration,Repeated Tamil premise loses source meaning,xnli_test_01804,dataset_quality
+300,ta,repetition,Repeated characters replace premise,xnli_test_00300,semantic_similarity
+301,ta,repetition,Repeated characters replace premise,xnli_test_00301,semantic_similarity
+302,ta,repetition,Repeated characters replace premise,xnli_test_00302,semantic_similarity
+2857,ta,omission,Only US abbreviation retained,xnli_test_02857,semantic_similarity
+1908,ta,distortion,Unrelated film description,xnli_test_01908,semantic_similarity
+1909,ta,distortion,Unrelated film description,xnli_test_01909,semantic_similarity
+1910,ta,distortion,Unrelated film description,xnli_test_01910,semantic_similarity
+1686,ta,omission,Only affirmation retained,xnli_test_01686,semantic_similarity
+1687,ta,omission,Only affirmation retained,xnli_test_01687,semantic_similarity
+1688,ta,omission,Only affirmation retained,xnli_test_01688,semantic_similarity
+942,ta,repetition,Repeated characters replace premise,xnli_test_00942,semantic_similarity
+943,ta,repetition,Repeated characters replace premise,xnli_test_00943,semantic_similarity
+944,ta,repetition,Repeated characters replace premise,xnli_test_00944,semantic_similarity
+4191,ta,omission,Game name followed by repeated punctuation,xnli_test_04191,semantic_similarity
+4192,ta,omission,Game name followed by repeated punctuation,xnli_test_04192,semantic_similarity
+4193,ta,omission,Game name followed by repeated punctuation,xnli_test_04193,semantic_similarity
+4032,ta,omission,Premise truncated,xnli_test_04032,semantic_similarity
+4033,ta,omission,Premise truncated,xnli_test_04033,semantic_similarity
+4034,ta,omission,Premise truncated,xnli_test_04034,semantic_similarity
+1951,hi,idiom,Goes overboard translated literally,xnli_test_01951,semantic_similarity
+1951,ta,distortion,Chivalry becomes displaying abilities,xnli_test_01951,semantic_similarity
+1961,hi,omission,Central question omitted,xnli_test_01961,semantic_similarity
+1961,ta,omission,Speaker and politeness omitted,xnli_test_01961,semantic_similarity
+4882,ta,distortion,Ranching terminology lost,xnli_test_04882,semantic_similarity
+4125,ta,omission,Only organization abbreviation retained,xnli_test_04125,semantic_similarity
+4126,ta,omission,Only organization abbreviation retained,xnli_test_04126,semantic_similarity
+4127,ta,omission,Only organization abbreviation retained,xnli_test_04127,semantic_similarity
+2261,ta,entity,Place becomes morning,xnli_test_02261,semantic_similarity
+1791,ta,omission,Most premise omitted,xnli_test_01791,semantic_similarity
+1792,ta,omission,Most premise omitted,xnli_test_01792,semantic_similarity
+1793,ta,omission,Most premise omitted,xnli_test_01793,semantic_similarity
+4054,hi,distortion,Recording becomes learning music,xnli_test_04054,semantic_similarity
+4054,ta,distortion,Recording becomes release event,xnli_test_04054,semantic_similarity
+4267,ta,distortion,Korbel leadership lost,xnli_test_04267,structural_screening
+4752,ta,omission,Spanish expression lost,xnli_test_04752,structural_screening
+4753,ta,omission,Spanish expression lost,xnli_test_04753,structural_screening
+4754,ta,omission,Spanish expression lost,xnli_test_04754,structural_screening
+4194,ta,omission,Numerical trend omitted,xnli_test_04194,structural_screening
+4195,ta,omission,Numerical trend omitted,xnli_test_04195,structural_screening
+4196,ta,omission,Numerical trend omitted,xnli_test_04196,structural_screening
+2652,ta,omission,Postal density comparison lost,xnli_test_02652,structural_screening
+2653,ta,omission,Postal density comparison lost,xnli_test_02653,structural_screening
+2654,ta,omission,Postal density comparison lost,xnli_test_02654,structural_screening
+3396,ta,distortion,September becomes February,xnli_test_03396,structural_screening
+3397,ta,distortion,September becomes February,xnli_test_03397,structural_screening
+3398,ta,distortion,September becomes February,xnli_test_03398,structural_screening
+879,ta,omission,Worth visiting statement lost,xnli_test_00879,structural_screening
+880,ta,omission,Worth visiting statement lost,xnli_test_00880,structural_screening
+881,ta,omission,Worth visiting statement lost,xnli_test_00881,structural_screening
+3813,ta,omission,Named entities and premise omitted,xnli_test_03813,structural_screening
+3814,ta,omission,Named entities and premise omitted,xnli_test_03814,structural_screening
+3815,ta,omission,Named entities and premise omitted,xnli_test_03815,structural_screening
+4935,ta,omission,Cheese/place distinction incomplete,xnli_test_04935,structural_screening
+4936,ta,omission,Cheese/place distinction incomplete,xnli_test_04936,structural_screening
+4937,ta,omission,Cheese/place distinction incomplete,xnli_test_04937,structural_screening
+1515,ta,distortion,Distance constraint altered,xnli_test_01515,structural_screening
+1516,ta,distortion,Distance constraint altered,xnli_test_01516,structural_screening
+1517,ta,distortion,Distance constraint altered,xnli_test_01517,structural_screening
+870,hi,omission,Holiday list truncated,xnli_test_00870,structural_screening
+871,hi,omission,Holiday list truncated,xnli_test_00871,structural_screening
+872,hi,omission,Holiday list truncated,xnli_test_00872,structural_screening
+4752,hi,omission,Spanish expression lost,xnli_test_04752,structural_screening
+4753,hi,omission,Spanish expression lost,xnli_test_04753,structural_screening
+4754,hi,omission,Spanish expression lost,xnli_test_04754,structural_screening
+4611,ta,omission,Cessation of noise lost,xnli_test_04611,structural_screening
+4612,ta,omission,Cessation of noise lost,xnli_test_04612,structural_screening
+4613,ta,omission,Cessation of noise lost,xnli_test_04613,structural_screening
+3216,ta,omission,Investment purpose omitted,xnli_test_03216,structural_screening
+3217,ta,omission,Investment purpose omitted,xnli_test_03217,structural_screening
+3218,ta,omission,Investment purpose omitted,xnli_test_03218,structural_screening
+4275,ta,omission,Contrasting clause omitted,xnli_test_04275,structural_screening
+4276,ta,omission,Contrasting clause omitted,xnli_test_04276,structural_screening
+4277,ta,omission,Contrasting clause omitted,xnli_test_04277,structural_screening
+868,hi,idiom,Literal idiom,xnli_test_00868,random_sample
+868,ta,idiom,Literal idiom and emotional meaning altered,xnli_test_00868,random_sample
+2823,all,source_ambiguity,English premise incomplete,xnli_test_02823,random_sample
+4847,hi,terminology,Vocabulary and intonation altered,xnli_test_04847,random_sample
+4847,ta,terminology,Vocabulary and intonation altered,xnli_test_04847,random_sample
+464,hi,distortion,Possessive construction lost,xnli_test_00464,random_sample
+464,ta,distortion,Recipient changed,xnli_test_00464,random_sample
+1678,hi,distortion,Bargain meaning altered,xnli_test_01678,random_sample
+1678,ta,distortion,Bargain meaning altered,xnli_test_01678,random_sample
+845,ta,distortion,Hypothesis scope altered,xnli_test_00845,random_sample
+1688,ta,entity,Buccaneers mistranslated in hypothesis,xnli_test_01688,random_sample
+2035,hi,omission,Concluding clause omitted,xnli_test_02035,random_sample
+2181,ta,terminology,Gables becomes rods,xnli_test_02181,random_sample
+4323,hi,idiom,Literal idiom and name spelling,xnli_test_04323,random_sample
+4323,ta,entity,Keyes becomes Khushbu,xnli_test_04323,random_sample

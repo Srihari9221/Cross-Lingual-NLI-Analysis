@@ -1,0 +1,5 @@
+model_key,model,model_id,source_language,input_language,condition,examples,sensitivity_examples,precision,batch_size,max_length,warmup_batches
+mdeberta,mDeBERTa-v3,MoritzLaurer/mDeBERTa-v3-base-mnli-xnli,hi,en,translated,5010,4923,FP32,32,512,3
+mdeberta,mDeBERTa-v3,MoritzLaurer/mDeBERTa-v3-base-mnli-xnli,ta,en,translated,5010,4923,FP32,32,512,3
+xlmv,XLM-V,MoritzLaurer/xlm-v-base-mnli-xnli,hi,en,translated,5010,4923,FP32,32,512,3
+xlmv,XLM-V,MoritzLaurer/xlm-v-base-mnli-xnli,ta,en,translated,5010,4923,FP32,32,512,3

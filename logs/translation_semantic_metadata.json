@@ -1,0 +1,15 @@
+{
+    "model_id": "sentence-transformers/LaBSE",
+    "embedding_dimension": 768,
+    "batch_size": 64,
+    "maximum_sequence_length": 256,
+    "maximum_observed_tokens": 260,
+    "unique_sentences_encoded": 31942,
+    "unique_sentences_requiring_truncation": 11,
+    "embedding_runtime_seconds": 47.79997943700005,
+    "sentence_level_records": 20040,
+    "pair_level_records": 10020,
+    "low_similarity_threshold": 0.4,
+    "semantic_equivalence_established": false,
+    "additional_records_excluded": 0
+}

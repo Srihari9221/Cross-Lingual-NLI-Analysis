@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "seed": 42,
+  "bootstrap_repetitions": 10000,
+  "paired_predictions": 20040,
+  "sensitivity_pairs": 19692,
+  "corrected": 1979,
+  "introduced": 1758,
+  "net_gain": 221,
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "seaborn": "0.13.2"
+  },
+  "limitations": [
+    "Original labels retained despite possible semantic drift",
+    "LaBSE proxy not human verification",
+    "Qualitative candidates require manual semantic interpretation",
+    "Single-run timing; shared translation allocation is accounting, not separate measurement",
+    "Exploratory semantic correlations are not causal and naive p-values ignore clustering"
+  ]
+}

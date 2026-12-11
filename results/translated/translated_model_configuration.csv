@@ -1,0 +1,3 @@
+model_key,model,model_id,architecture,hidden_size,num_hidden_layers,vocabulary_size,max_position_embeddings,num_labels,label_mapping,probability_order,revision
+mdeberta,mDeBERTa-v3,MoritzLaurer/mDeBERTa-v3-base-mnli-xnli,deberta-v2,768,12,251000,512,3,"{""0"": ""entailment"", ""1"": ""neutral"", ""2"": ""contradiction""}","[0, 1, 2]",
+xlmv,XLM-V,MoritzLaurer/xlm-v-base-mnli-xnli,xlm-roberta,768,12,901629,514,3,"{""0"": ""entailment"", ""1"": ""neutral"", ""2"": ""contradiction""}","[0, 1, 2]",
